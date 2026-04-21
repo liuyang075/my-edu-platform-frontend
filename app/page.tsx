@@ -217,6 +217,15 @@ export default function HomePage() {
                 进入控制平台
                 <span className="ml-4 text-[28px] leading-none">›</span>
               </Link>
+
+              <div className="mt-5 inline-flex items-center gap-3 rounded-full border border-white/12 bg-black/18 px-4 py-2.5 text-sm text-white/78 shadow-[0_8px_24px_rgba(0,0,0,0.16)] backdrop-blur-md">
+                <span className="inline-flex h-5 items-center rounded-full border border-white/10 bg-white/8 px-2 text-[11px] font-medium tracking-[0.12em] text-white/72 uppercase">
+                  Demo
+                </span>
+                <span className="leading-none">
+                  当前为平台演示版本，部分功能仍在开发与完善中。
+                </span>
+              </div>
             </div>
           </div>
         </div>
